@@ -1,6 +1,6 @@
 # Day 13 – Fundamentals of Computer Networks and IP Addressing
 
-**Date:** 17 July 2026
+**Date:** 08 July 2026
 
 ## Objective
 
