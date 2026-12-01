@@ -1,6 +1,6 @@
 # Day 8 - Introduction to Metasploitable and Basic Attack Demonstration
 
-**Date:** 10 July 2026
+**Date:** 1 July 2026
 
 ## Objective
 The objective of today's session was to understand the purpose of Metasploitable, learn why it is used in cybersecurity training, install it in VMware, and observe how vulnerable machines can be used for ethical hacking practice.
