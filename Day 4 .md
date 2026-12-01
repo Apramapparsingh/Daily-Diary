@@ -1,6 +1,6 @@
 # Cyber Security Training - Day 4
 
-**Date:** 06 July 2026
+**Date:** 25 June 2026
 
 ---
 
