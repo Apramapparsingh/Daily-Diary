@@ -1,6 +1,6 @@
 # Cyber Security Training - Day 6
 
-**Date:** 08 July 2026
+**Date:** 29 June 2026
 
 ## Objective
 
