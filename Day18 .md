@@ -1,6 +1,6 @@
 # Day 18 – Cybersecurity Training Diary
 
-**Date:** 24/07/2026  
+**Date:** 16/07/2026  
 **Topic:** TryHackMe – Network Scanning and Enumeration
 
 ## Tasks Performed
