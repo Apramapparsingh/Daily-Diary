@@ -1,6 +1,6 @@
 # Day 01 - Introduction to Cybersecurity & Lab Setup
 
-**Date:** July 1, 2026
+**Date:** June 22, 2026
 
 ## Objective
 
