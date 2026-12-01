@@ -1,6 +1,6 @@
 # Day 02 - Basic Commands of Kali Linux
 
-**Date:** July 2, 2026
+**Date:** June 23, 2026
 
 ## Objective
 
