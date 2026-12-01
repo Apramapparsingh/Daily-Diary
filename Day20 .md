@@ -1,6 +1,6 @@
 # Cybersecurity Training – Day 20
 
-**Date:** 20/07/2026 *(Please verify the date: Day 19 was dated 25/07/2026.)*  
+**Date:** 20/07/2026 
 **Topic:** Wireless Network Security and Wi-Fi Password Security Testing
 
 ## Objective
